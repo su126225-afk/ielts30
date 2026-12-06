@@ -467,6 +467,204 @@
      ]
     }
    ]
+  },
+  {
+   "day": 8,
+   "title": "Full Mock · Test 10",
+   "focus": "Reading: Deep sea discovery · Dark chocolate’s health-giving benefits · The placebo effect",
+   "test": 10,
+   "tasks": [
+    {
+     "id": "listening",
+     "type": "listening",
+     "title": "Listening · Part 1–4 (40 savol)",
+     "minutes": 40,
+     "url": "ie-listening-10.html"
+    },
+    {
+     "id": "reading",
+     "type": "reading",
+     "title": "Reading · Passage 1–3 (40 savol)",
+     "minutes": 60,
+     "url": "ie-reading-10.html"
+    },
+    {
+     "id": "writing",
+     "type": "writing",
+     "title": "Writing · Task 2 — AI tekshiradi",
+     "minutes": 40,
+     "ref": "6d51d146-4e41-5e1f-bc4c-4a253434e4f4"
+    },
+    {
+     "id": "speaking",
+     "type": "speaking",
+     "title": "Speaking · Part 1, 2, 3",
+     "minutes": 14,
+     "note": "Imtihondagidek: Part 1 — 4–5 daqiqa, Part 2 — 1 daqiqa tayyorgarlik + 1–2 daqiqa gapirish, Part 3 — 4–5 daqiqa.",
+     "parts": [
+      {
+       "title": "Part 1 — Hometown & Cars",
+       "time": "4–5 min",
+       "questions": [
+        "Please describe your hometown a little.",
+        "What is your town well-known for?",
+        "Do you like your hometown?",
+        "What type of car do you like?",
+        "What colour car would you choose to buy?",
+        "Do you think car colours are important?",
+        "What do you usually do when there’s a traffic jam?"
+       ]
+      },
+      {
+       "title": "Part 2 — Plan you had to change",
+       "time": "1 + 2 min",
+       "cue": "Describe a plan you had to change.\nYou should say:\n• what the plan was\n• why you had to change it\n• what the new plan was\n• how you felt about the change"
+      },
+      {
+       "title": "Part 3 — Planning",
+       "time": "4–5 min",
+       "questions": [
+        "Do old people often change plans?",
+        "Do young people like to change plans?",
+        "What are the common reasons when people need to change plans?",
+        "How would you tell your friends if you had to change your plans?",
+        "How does technology help people make plans?",
+        "Why do parents still make plans for their children nowadays?"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 9,
+   "title": "Full Mock · Test 11",
+   "focus": "Reading: Tunnelling under the Thames · The origin and development of applause · The Antikythera mechanism",
+   "test": 11,
+   "tasks": [
+    {
+     "id": "listening",
+     "type": "listening",
+     "title": "Listening · Part 1–4 (40 savol)",
+     "minutes": 40,
+     "url": "ie-listening-11.html"
+    },
+    {
+     "id": "reading",
+     "type": "reading",
+     "title": "Reading · Passage 1–3 (40 savol)",
+     "minutes": 60,
+     "url": "ie-reading-11.html"
+    },
+    {
+     "id": "writing",
+     "type": "writing",
+     "title": "Writing · Task 1 — AI tekshiradi",
+     "minutes": 20,
+     "ref": "12772d87-e7b8-5a2e-bb29-009c572ab15b"
+    },
+    {
+     "id": "speaking",
+     "type": "speaking",
+     "title": "Speaking · Part 1, 2, 3",
+     "minutes": 14,
+     "note": "Imtihondagidek: Part 1 — 4–5 daqiqa, Part 2 — 1 daqiqa tayyorgarlik + 1–2 daqiqa gapirish, Part 3 — 4–5 daqiqa.",
+     "parts": [
+      {
+       "title": "Part 1 — Home and Accommodation & Headphones",
+       "time": "4–5 min",
+       "questions": [
+        "What colour would you choose to paint the walls of your room?",
+        "What colour would you never use in your home?",
+        "Can you describe the place where you live?",
+        "Do you use headphones?",
+        "In what situations would you use headphones?",
+        "What type of headphones do you use?",
+        "In what situations would you NOT use headphones?"
+       ]
+      },
+      {
+       "title": "Part 2 — Food for special occasions",
+       "time": "1 + 2 min",
+       "cue": "Describe a type of food that people eat at special events.\nYou should say:\n• what the food is\n• why people eat it at special events\n• how people prepare this food\n• why you like this food so much"
+      },
+      {
+       "title": "Part 3 — Food",
+       "time": "4–5 min",
+       "questions": [
+        "What food do you eat on special occasions?",
+        "Is food now better than in the past?",
+        "Are there any differences between the food people eat today and the food people ate in the past?"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "day": 10,
+   "title": "Full Mock · Test 12",
+   "focus": "Reading: The history of pencil · Seaweeds · Who looks after the children in today’s Britain?",
+   "test": 12,
+   "tasks": [
+    {
+     "id": "listening",
+     "type": "listening",
+     "title": "Listening · Part 1–4 (40 savol)",
+     "minutes": 40,
+     "url": "ie-listening-12.html"
+    },
+    {
+     "id": "reading",
+     "type": "reading",
+     "title": "Reading · Passage 1–3 (40 savol)",
+     "minutes": 60,
+     "url": "ie-reading-12.html"
+    },
+    {
+     "id": "writing",
+     "type": "writing",
+     "title": "Writing · Task 2 — AI tekshiradi",
+     "minutes": 40,
+     "ref": "ff0a03b5-2552-5e8c-8028-14b6fa6ffab1"
+    },
+    {
+     "id": "speaking",
+     "type": "speaking",
+     "title": "Speaking · Part 1, 2, 3",
+     "minutes": 14,
+     "note": "Imtihondagidek: Part 1 — 4–5 daqiqa, Part 2 — 1 daqiqa tayyorgarlik + 1–2 daqiqa gapirish, Part 3 — 4–5 daqiqa.",
+     "parts": [
+      {
+       "title": "Part 1 — Work and Studies & Outer Space and Stars",
+       "time": "4–5 min",
+       "questions": [
+        "Do you work or are you a student?",
+        "What work do you do? / What subjects are you studying?",
+        "Why did you choose that job?",
+        "Do you want to travel in the outer space?",
+        "What would you do if you had an opportunity?",
+        "Do you think it’s necessary to see other planets?",
+        "Are you interested in films about outer space and stars?"
+       ]
+      },
+      {
+       "title": "Part 2 — Live sports event you watched",
+       "time": "1 + 2 min",
+       "cue": "Describe a time when you watched a live sports event and liked it.\nYou should say:\n• what the sports event was\n• where and when the sports event took place\n• why you watched it live\n• why you liked it live"
+      },
+      {
+       "title": "Part 3 — Sports Events, Competition",
+       "time": "4–5 min",
+       "questions": [
+        "What is the difference between watching sports events at home and at the stadium?",
+        "What are the advantages of watching sports events online?",
+        "Why does somebody dislike to watch the Olympic Games?"
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "writing": [
@@ -532,6 +730,33 @@
    "max_words": 0,
    "image_url": "https://engnovatewebsitestorage.blob.core.windows.net/ielts-writing-task-1-images/e55cb3de2a23cd28",
    "prompt": "You should spend about 20 minutes on this task.\n\nThe graph below shows the percentage of workers in 5 different European countries with a day or more absence from 1991 to 2001.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words."
+  },
+  {
+   "id": "6d51d146-4e41-5e1f-bc4c-4a253434e4f4",
+   "kind": "task2",
+   "title": "Marathon · IELTS 30 · Day 8 · Writing Task 2",
+   "min_words": 250,
+   "max_words": 0,
+   "image_url": "",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn today's world, it is private companies rather than governments who pay for and carry out most scientific research. Do you think the advantages of this situation outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
+  },
+  {
+   "id": "12772d87-e7b8-5a2e-bb29-009c572ab15b",
+   "kind": "task1",
+   "title": "Marathon · IELTS 30 · Day 9 · Writing Task 1",
+   "min_words": 150,
+   "max_words": 0,
+   "image_url": "https://su126225-afk.github.io/ielts30/ie-w11-task1.png",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe table shows the number of employees and factories producing silk in England and Wales between 1851 and 1901.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words."
+  },
+  {
+   "id": "ff0a03b5-2552-5e8c-8028-14b6fa6ffab1",
+   "kind": "task2",
+   "title": "Marathon · IELTS 30 · Day 10 · Writing Task 2",
+   "min_words": 250,
+   "max_words": 0,
+   "image_url": "",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people think that governments should focus only on their own citizens rather than helping people in other countries. To what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words."
   }
  ]
 }
